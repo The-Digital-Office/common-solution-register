@@ -22,9 +22,10 @@ records, which come from the real record set.
 The Scottish Government Design System 4.3.0 is vendored under
 `src/csr/static/vendor/sgds/4.3.0/` (see `SOURCE.md` there). `static/js/init.js`
 initialises the components the site uses: the mobile site navigation, skip
-links and details. The header follows the design system's site header with
-its mobile menu control; its icons are inline SVG paths, because the design
-system's graphic assets are not vendored. Above the title it shows
+links, details, and the character count on draft form fields with a length
+limit. The header follows the design system's site header with its mobile menu
+control; its icons are inline SVG paths, because the design system's graphic
+assets are not vendored. Above the title it shows
 `header_line` from `site.toml` ("Scottish public sector"), as the wireframes
 show since change W1.
 
